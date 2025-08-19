@@ -1,0 +1,9 @@
+body {
+  font-family: Arial, sans-serif;
+}
+#qrcode {
+  margin-top: 20px;
+}
+.btn:hover{
+        background-color: green;color: white;
+}
